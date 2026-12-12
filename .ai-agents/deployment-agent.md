@@ -6,8 +6,8 @@
 - GitHub: `MSPixelPulseAgency/wedding-and-events`
 - Branch: `main`
 - Vercel project: `wedding-planner`
-- Canonical production URL: `https://luma-event-planning.vercel.app/`
-- Legacy alias retained: `https://luma-weddings-events.vercel.app/`
+- Canonical production URL: `https://wedding.mspixelpulse.com/`
+- Vercel aliases (`wedding-and-events`, `luma-event-planning`, `luma-weddings-events`) redirect to it through `vercel.json`
 
 Confirm these identifiers and inspect `.vercel/project.json` before any future deployment. Never deploy a similarly named checkout.
 
@@ -18,7 +18,7 @@ Confirm these identifiers and inspect `.vercel/project.json` before any future d
 3. Run `npm install`, lint, tests, build, SEO audit and `git diff --check`.
 4. Commit a focused change and push `main`.
 5. Deploy with the authenticated Vercel CLI when requested.
-6. Confirm the canonical alias, direct nested routes, media, sitemap, robots, mobile containment, console health and requested interactions.
+6. Confirm the canonical alias, direct nested routes, media, robots and the noindex header, mobile containment, console health and requested interactions.
 
 ## Vercel settings
 

@@ -4,8 +4,9 @@ LUMA is a premium React/Vite wedding and event planning demo created for the MSP
 
 ## Live site
 
-- Production: https://luma-event-planning.vercel.app/
-- Legacy alias: https://luma-weddings-events.vercel.app/
+- Production: https://wedding.mspixelpulse.com/
+- The Vercel aliases (`wedding-and-events`, `luma-event-planning`, `luma-weddings-events`) redirect to it through `vercel.json`
+- The demo is public but not indexed (`noindex, follow` header and meta tag, crawlable `robots.txt`, no sitemap)
 - Repository: https://github.com/MSPixelPulseAgency/wedding-and-events
 
 ## Experience highlights
@@ -66,7 +67,7 @@ npm run build
 npm run check:seo
 ```
 
-`npm run build` runs Vite and then creates the route documents, `sitemap.xml`, and `og-luma.jpg` in `dist/`.
+`npm run build` runs Vite and then creates the route documents and `og-luma.jpg` in `dist/`.
 
 ## Media
 
@@ -102,8 +103,8 @@ Vercel settings:
 ## Website and demo management
 
 - **Live Website:** [https://wedding.mspixelpulse.com](https://wedding.mspixelpulse.com)
-- **Original Vercel URL (fallback):** [https://wedding-and-events.vercel.app](https://wedding-and-events.vercel.app)
+- **Original Vercel URL:** `https://wedding-and-events.vercel.app` (redirects to the live website)
 - **MSPixelPulse Projects:** [MSPixelPulse Projects](https://mspixelpulse.com/projects)
 - **Aurelion Demo Library:** [Private Demo Management — Owner Access Required](https://mahakpatel.com/play/ai?view=demo-library)
 
-The category subdomain is the primary public demo link; the original Vercel address stays available as a fallback. The Aurelion link is an owner-only management interface and does not grant access.
+The category subdomain is the primary public demo link; the original Vercel address redirects to it (`vercel.json`). The Aurelion link is an owner-only management interface and does not grant access.
