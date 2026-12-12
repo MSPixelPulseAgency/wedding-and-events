@@ -2,7 +2,7 @@
 
 LUMA is a fictional premium wedding and event planning concept created as an MSPixelPulse portfolio demo. It is presented as serving Toronto, the Greater Toronto Area, Ontario destinations and destination celebrations. Portfolio stories, packages, testimonials and availability are illustrative and must not be treated as verified client work or live business claims.
 
-Canonical site: https://luma-event-planning.vercel.app/
+Canonical site: https://wedding.mspixelpulse.com/
 
 ## Main content
 

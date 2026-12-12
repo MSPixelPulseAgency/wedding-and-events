@@ -5,8 +5,8 @@ This repository contains the standalone `MSPixelPulseAgency/wedding-and-events` 
 - Brand: LUMA Weddings & Events
 - Contact details: `hello@mspixelpulse.com`, `+1 365-883-0338`
 - Service context: concept studio presented as serving Toronto, the GTA and destination celebrations
-- Production URL: `https://luma-event-planning.vercel.app/`
-- Legacy alias: `https://luma-weddings-events.vercel.app/`
+- Production URL: `https://wedding.mspixelpulse.com/` (canonical host). `vercel.json` redirects `wedding-and-events.vercel.app`, `luma-event-planning.vercel.app` and `luma-weddings-events.vercel.app` to it.
+- The demo is public but not indexed: every route sends `X-Robots-Tag: noindex, follow` with the matching robots meta tag, `robots.txt` allows crawling, and no sitemap is published.
 - Demo content must remain clearly illustrative and must not acquire invented business claims.
 - Keep stock-media credits in `CREDITS.md` and do not replace assets with unlicensed editorial photography.
 - Preserve semantic HTML, keyboard interactions, visible focus, reduced-motion behaviour and mobile containment.

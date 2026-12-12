@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async'
 
-const siteUrl = 'https://luma-event-planning.vercel.app'
+const siteUrl = 'https://wedding.mspixelpulse.com'
 const defaultImage = `${siteUrl}/og-luma.jpg`
 
 export function SEO({ title, description, path = '/', type = 'website', image = defaultImage, breadcrumbs = [], article }) {
@@ -46,6 +46,7 @@ export function SEO({ title, description, path = '/', type = 'website', image = 
     <Helmet>
       <title>{title}</title>
       <meta name="description" content={description} />
+      <meta name="robots" content="noindex, follow" />
       <link rel="canonical" href={canonical} />
       <meta property="og:type" content={type} />
       <meta property="og:title" content={title} />

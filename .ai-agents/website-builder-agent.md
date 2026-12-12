@@ -10,8 +10,7 @@ Maintain the standalone LUMA Weddings & Events demo at `MSPixelPulseAgency/weddi
 - Phone: `+1 365-883-0338`
 - WhatsApp: `+1 365-883-0338` (`https://wa.me/13658830338`)
 - Social profiles: unconfigured placeholders
-- Production: `https://luma-event-planning.vercel.app/`
-- Legacy alias: `https://luma-weddings-events.vercel.app/`
+- Production: `https://wedding.mspixelpulse.com/` (the Vercel aliases redirect to it)
 
 ## Responsibilities
 

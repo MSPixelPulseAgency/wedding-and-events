@@ -6,7 +6,7 @@ import { allRouteMeta as routeMeta } from '../src/data/routeMeta.js'
 const projectRoot = path.resolve(import.meta.dirname, '..')
 const distDir = path.join(projectRoot, 'dist')
 const baseHtml = await readFile(path.join(distDir, 'index.html'), 'utf8')
-const siteUrl = 'https://luma-event-planning.vercel.app'
+const siteUrl = 'https://wedding.mspixelpulse.com'
 const escapeHtml = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
 
 function buildHtml(route, title, description) {
@@ -51,13 +51,6 @@ for (const [route, title, description] of routeMeta) {
 const notFound = buildHtml('/404', 'Page Not Found | LUMA Weddings & Events', 'The requested LUMA page could not be found.')
 await writeFile(path.join(distDir, '404.html'), notFound)
 
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${routeMeta.map(([route]) => `  <url><loc>${siteUrl}${route === '/' ? '/' : route}</loc><lastmod>2026-08-26</lastmod></url>`).join('\n')}
-</urlset>
-`
-await writeFile(path.join(distDir, 'sitemap.xml'), sitemap)
-
 const ogSource = path.join(distDir, 'media/images/floral-wedding-interior.webp')
 const overlay = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
   <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#171715" stop-opacity=".8"/><stop offset=".8" stop-color="#171715" stop-opacity=".08"/></linearGradient></defs>
@@ -68,4 +61,4 @@ const overlay = Buffer.from(`<svg width="1200" height="630" xmlns="http://www.w3
 </svg>`)
 await sharp(ogSource).resize(1200, 630, { fit: 'cover' }).composite([{ input: overlay }]).jpeg({ quality: 84, progressive: true }).toFile(path.join(distDir, 'og-luma.jpg'))
 
-console.log(`Generated ${routeMeta.length} route documents, sitemap.xml and og-luma.jpg.`)
+console.log(`Generated ${routeMeta.length} route documents and og-luma.jpg.`)
